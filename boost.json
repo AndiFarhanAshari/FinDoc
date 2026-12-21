@@ -1,0 +1,18 @@
+{
+    "agents": [
+        "claude_code",
+        "cursor",
+        "copilot",
+        "opencode"
+    ],
+    "cloud": false,
+    "guidelines": true,
+    "herd_mcp": false,
+    "mcp": true,
+    "sail": false,
+    "skills": [
+        "laravel-best-practices",
+        "echo-development",
+        "tailwindcss-development"
+    ]
+}
