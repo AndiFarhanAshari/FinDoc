@@ -3,5 +3,8 @@ providers = ["php", "node"]
 [variables]
 NIXPACKS_NODE_VERSION = "22"
 
+[phases.build]
+cmds = ["npm run build"]
+
 [start]
 cmd = "sh railway/start.sh"
